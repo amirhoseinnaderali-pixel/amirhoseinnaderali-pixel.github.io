@@ -1,12 +1,7 @@
-# Amirhossein Research Website
+# Amirhossein Naderali · Research website
 
-GitHub Pages-ready static personal research website.
+[Public site](https://amirhoseinnaderali-pixel.github.io/)
 
-## Publish
-1. Create a public repository named `YOUR_USERNAME.github.io`.
-2. Upload `index.html`, `styles.css`, and your final `cv.pdf`.
-3. Go to Settings → Pages → Deploy from branch → main → /root.
-4. Replace `YOUR_EMAIL@example.com` with your real email.
-5. Replace the LinkedIn placeholder with your actual profile.
+Edit the research summaries in `index.html` and the shared theme in `styles.css`. The legacy `cv.html` URL provides a way to request the current CV.
 
-No build step is required.
+Run `python3 -m http.server 8000` in the repository root and open http://localhost:8000/. Check the navigation links, email links and both themes before publishing.
