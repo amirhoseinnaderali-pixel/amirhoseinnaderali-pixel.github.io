@@ -105,3 +105,22 @@ body.light .accent-node{border-color:rgba(88,112,0,.28);background:linear-gradie
 @media(max-width:900px){.hero{min-height:auto}.tree-hero{height:500px;margin-top:-10px}.hero-tree-svg{height:460px}.tree-motto{right:2%;bottom:8px}.axis-root{left:5%}.axis-branch{right:0}.axis-leaf{left:0}}
 @media(max-width:560px){.hero-philosophy{font-size:13px}.tree-hero{height:430px}.hero-tree-svg{height:400px}.light-orb{top:5px;width:65px;height:65px}.tree-axis{font-size:8px}.tree-axis span{font-size:9px}.axis-root{bottom:4px;left:0}.axis-branch{top:44%;right:-2px}.axis-leaf{top:27%;left:-2px}.tree-motto{position:relative;right:auto;bottom:auto;width:100%;text-align:left;grid-column:1;align-self:end;margin-bottom:-2px;padding:0 4px}.tree-hero{display:flex;flex-direction:column;justify-content:center;gap:0}.hero-tree-svg{flex:0 0 auto}}
 @media (prefers-reduced-motion:reduce){.light-orb,.tree-canopy,.tree-leaves circle,.tree-glow circle{animation:none!important}}
+
+.hero>.hero-glow{position:absolute;z-index:0}
+.hero>div:not(.hero-glow){min-width:0}
+.hero{min-height:0;padding-block:55px}
+.hero h1{font-size:clamp(1.8rem,6.4vw,6rem);overflow-wrap:anywhere}
+.section{scroll-margin-top:75px}
+@media(max-width:700px){
+  .hero{padding-top:45px;gap:12px;grid-template-columns:minmax(0,1fr)}
+  .hero h1{font-size:9vw}
+  .actions{flex-wrap:wrap}
+  .tree-hero{width:100%}
+  .contact a,.row strong{overflow-wrap:anywhere}
+  .nav nav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;max-width:60vw}
+  .nav nav a{flex-shrink:0}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .section,.card,.tree-node,.tree-root,.cv,.contact{opacity:1;transform:none}
+}
